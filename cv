@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <title>CV - Sənin Adın</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: auto;
+            padding: 20px;
+        }
+        h1 {
+            color: #333;
+        }
+        .section-title {
+            font-size: 20px;
+            font-weight: bold;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Sənin Adın</h1>
+    <p><strong>Email:</strong> example@gmail.com</p>
+    <p><strong>Telefon:</strong> +994 XX XXX XX XX</p>
+
+    <div class="section-title">Haqqımda</div>
+    <p>Qısa məlumat...</p>
+
+    <div class="section-title">Təhsil</div>
+    <ul>
+        <li>Universitet – İxtisas (il)</li>
+    </ul>
+
+    <div class="section-title">İş təcrübəsi</div>
+    <ul>
+        <li>Şirkət – Vəzifə (il)</li>
+    </ul>
+
+    <div class="section-title">Bacarıqlar</div>
+    <ul>
+        <li>HTML, CSS, JavaScript</li>
+    </ul>
+
+</body>
+</html>
